@@ -1,0 +1,185 @@
+html{
+    scroll-behavior: smooth;
+}
+body{
+    background-color: #FFF1E4;
+    padding: 20px 0px;
+}
+
+.navbar{
+    position: fixed;
+    top: 5px;
+    left: 15%;
+    width: 70%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 5px 20px;
+
+    backdrop-filter: blur(10px);
+    background-color: #ffd6dcc0;
+}
+form{
+    margin: 40px 20px;
+}
+header{
+    height: 50px;
+    border-radius: 30px;
+}
+
+.hero-image{
+    margin: 0px 20px;
+    width: 50%;
+    height: 60%;
+    border-radius: 20px;
+    box-shadow: 0px 0px 10px #00000080;
+    border: 5px solid #eaaec2;
+    float: left;
+}
+
+a{
+    text-decoration: none;
+    margin: 0px 8px;
+    color: #63260f;
+    font-family: cursive;
+    font-size: 18px;
+}
+a:hover{
+    color: #eaaec2;
+    transition: 0.3s;
+}
+
+#recipe-section, #contact-section{
+        scroll-margin-top: 80px;
+}
+
+.main-content{
+    margin-top: 90px;
+    padding: 0px 20px;
+    align-items: center;
+    text-align: center;
+}
+
+.recipe-content{
+    padding: 0px 20px;
+    text-align: left;
+    font-size: 16px;
+    color: #63260f;
+    font-family: cursive;
+    text-align: left;
+    margin-top: 90px;
+}
+
+img{
+    width: 40%;
+    height: 400px;
+    object-fit: cover;
+    border-radius: 20px;
+    box-shadow: 0px 0px 10px #00000080;
+    border: 5px solid #eaaec2;
+}
+.img-wrapper, .button-wrapper{
+    text-align: center;
+}
+
+img:hover{
+    transform: scale(0.95);
+    transition: 0.3s;
+    border: 5px dashed #eaaec2;
+}
+
+.recipe-list{
+    margin-top: 50px;
+    display: grid;
+    /* grid-template-columns: repeat(4, 1fr); */
+    text-align: center;
+    gap: 20px;
+}
+
+.description, .search-p{
+    font-size: 16px;
+    color: #63260f;
+    font-family: cursive;
+    text-align: center;
+    padding: 0px 200px;
+    
+}
+
+h1, h2, h4{
+    text-align: center;
+    margin-top: 20px;
+    color: #63260f;
+    font-family: cursive;
+}
+
+button{
+    background-color: #FFB6B9;
+    border: 3px outset #c4907d;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+button:hover{
+    background-color: #d5a0ae;
+    transition: 0.3s;
+    border: 3px inset #c4907d;
+}
+
+input[type="search"]{
+    padding: 10px;
+    border-radius: 4px;
+    border: 1px solid #ccc;
+    width: 300px;
+}
+
+.hero-text{
+    text-align: center;
+    margin-top: 20px;
+    font-size: 18px;
+    line-height: 1.6;
+    /* font-weight: bolder; */
+    color: #772f12;
+    font-family: cursive;
+}
+
+ol{
+    text-align: left;
+    font-size: 16px;
+    color: #63260f;
+    font-family: cursive;
+    line-height: 1.6;
+    margin: 20px 0px;
+
+}
+dt{
+    font-weight: bold;
+    margin: 10px 0px;
+}
+
+ul{
+    margin: 10px 0px;
+    list-style: disc;
+}
+
+table{
+    border: 5px solid #c4907d;
+    empty-cells: show;
+    border-collapse: separate;
+}
+th{
+    background-color: #ffd6dc;
+}
+tr:hover{
+    background-color: #c4907d;
+    cursor: grab;
+}
+
+.flavors{
+    text-align: left;
+    font-size: 16px;
+    color: #63260f;
+    font-family: cursive;
+    line-height: 1.6;
+    margin: 20px 0px;
+}

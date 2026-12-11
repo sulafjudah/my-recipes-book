@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Recipes Book</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="web.js" defer></script>
+</head>
+
+<body>
+    
+    <header class="navbar">
+        <div class="logo">
+            <h1>My Recipes Book</h1>
+        </div>
+        <nav>
+            <a href="home.html">Home</a>
+            <a href="#recipe-section">Recipes</a>
+            <a href="cooking-tips.html">Cooking Tips</a>
+            <a href="favorite-ingredients.html">Favorite Ingredients</a>
+            <a href="#contact-section">Contact</a>
+        </nav>
+
+    </header>
+
+    <div class="main-content" id="about-section">
+        <h1>Featured Recipes</h1>
+        <p class="description">
+            Welcome to my collection of favorite recipes!
+            From comforting homemade meals to irresistible treats, every dish brings its own flavor, story, and a little touch of love.
+            Explore, discover, and find something delicious to make your next meal a memorable one.<br><br>
+            Happy cooking!
+        </p>
+
+        <form class="search-bar" id="recipe-search-form">
+            <input type="search" placeholder="Search for recipes (e.g., pasta, salad) . . ." id="recipe-search-input">
+            <button type="submit" class="search-button">Search</button>
+            <p id="search-status" class="search-p" aria-live="polite"></p>
+        </form>
+    </div>
+
+    
+    <div class="recipe-list" id="recipe-section">
+
+        <a class="recipe-card" href="noodles.html" data-recipe="beef noodles quick dinner">
+            <h3>Beef Noodles</h3>
+            <img src="noodles.jpeg" alt="Recipe 1">
+            <p class="description">A comforting bowl of tender noodles tossed in a rich flavor,
+                served with beef slices and topped with freshly chopped parsley.
+                A simple yet flavorful dish that brings together buttery goodness, aromatic garlic,
+                and perfectly seasoned beef in every bite.
+            </p>
+        </a>
+
+        <a class="recipe-card" href="crispy-chicken.html" data-recipe="crispy chicken mozzarella rice triangles">
+            <h3>Crispy Chicken & Mozzarella Rice Triangles</h3>
+            <img src="crunchy.jpeg" alt="Recipe 2">
+            <p class="description">Golden, crunchy on the outside and irresistibly cheesy on the inside!
+                These delicious rice triangles are made with seasoned rice,
+                filled with tender chicken pieces and gooey mozzarella cheese,
+                then coated in a crispy golden crust and fried to perfection.
+                Every bite combines the comforting taste of savory rice, flavorful chicken,
+                and melted cheese, making them a perfect snack, appetizer, or party treat.
+            </p>
+        </a>
+
+
+        <a class="recipe-card" href="creamy-rice.html" data-recipe="creamy golden chicken vegetable rice">
+            <h3>Creamy Golden Chicken & Vegetable Rice</h3>
+            <img src="cream.jpeg" alt="Recipe 3">
+            <p class="description">A comforting and flavorful dish featuring fluffy rice topped with tender,
+                pan-fried chicken and a colorful medley of sautéed vegetables,
+                all generously coated in a rich, creamy golden sauce.
+                Inspired by the warmth and aromatic flavors of curry,
+                this dish brings together savory chicken, fresh vegetables,
+                and a velvety sauce infused with delicate spices. Every spoonful offers a delicious combination of creamy textures,
+                hearty ingredients, and satisfying flavors, making it a wonderful meal for lunch or dinner.
+            </p>
+        </a>
+
+    </div>
+    
+
+    <div class="footer" id="contact-section">
+        <p>&copy; 2026 My Recipes Book. All rights reserved.</p>
+        <p>email: sulafjudah@gmail.com</p>
+    </div>
+
+</body>
+
+</html>
